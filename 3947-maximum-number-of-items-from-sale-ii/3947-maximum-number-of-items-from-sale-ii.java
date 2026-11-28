@@ -1,27 +1,38 @@
 class Solution {
-    
     public int maximumSaleItems(int[][] items, int budget) {
-        Arrays.sort(items, (a, b) -> Integer.compare(a[1], b[1]));
-        int mx = 0;
-        for (int[] item : items) mx = Math.max(mx, item[0]);
-        int[] freq = new int[mx + 1];
-        for (int[] item : items) freq[item[0]]++;
-        for (int i = 1; i <= mx; i++) {
-            if (freq[i] > 0) {
-                for (int j = i * 2; j <= mx; j += i) freq[i] += freq[j];
-            }
+        int n = items.length;
+        int[] cnt = new int[n + 1];
+        int pMin = Integer.MAX_VALUE;
+        for (int[] it : items) {
+            cnt[it[0]]++;
+            if (it[1] < pMin) pMin = it[1];
         }
-        int mn = items[0][1];
-        int ans = 0;
-        for (int[] item : items) {
-            int factor = item[0], price = item[1];
-            if (price - mn > mn) break;
-            int cnt = freq[factor] - 1;
-            int take = Math.min(cnt, budget / price);
-            ans += take * 2;
-            budget -= take * price;
+        int[] mult = new int[n + 1];
+        for (int f = 1; f <= n; f++) {
+            if (cnt[f] == 0) continue;
+            int s = 0;
+            for (int m = f; m <= n; m += f) s += cnt[m];
+            mult[f] = s;
         }
-        ans += budget / mn;
-        return ans;
+        long limit = 2L * pMin;
+        long[] keys = new long[n];
+        int k = 0;
+        for (int[] it : items) {
+            int d = mult[it[0]] - 1;
+            if (d > 0 && it[1] < limit) keys[k++] = ((long) it[1] << 17) | d;   // d < 2^17
+        }
+        Arrays.sort(keys, 0, k); 
+        long rem = budget, t = 0, best = rem / pMin;
+        for (int i = 0; i < k; i++) {
+            long q = keys[i] >>> 17, d = keys[i] & 0x1FFFF;
+            if (q > rem) break;
+            long take = Math.min(d, rem / q);
+            t += take;
+            rem -= take * q;
+            long v = 2 * t + rem / pMin;
+            if (v > best) best = v;
+            if (take < d) break;
+        }
+        return (int) best;
     }
 }
