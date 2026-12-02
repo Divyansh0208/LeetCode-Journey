@@ -1,60 +1,69 @@
 class Solution {
-    int n;
-    String s;
-    List<Character> alpha;
-    List<Integer> ind;
+    class Union {
+        int[] par;
+        int[] size;
 
-    public void bfs(int src, boolean[] vis, List<Integer>[] adjList) {
-        alpha = new ArrayList<>();
-        ind = new ArrayList<>();
-        Queue<Integer> q = new LinkedList<>();
-        q.offer(src);
-        vis[src] = true;
+        public Union(int n) {
+            par = new int[n];
+            size = new int[n];
 
-        while (!q.isEmpty()) {
-            int node = q.poll();
-            ind.add(node);
-            alpha.add(s.charAt(node));
-            for (int neigh : adjList[node]) {
-                if (!vis[neigh]) {
-                    q.offer(neigh);
-                    vis[neigh] = true;
-                }
+            for(int i = 0; i < n; i++) {
+                par[i] = i;
+                size[i] = 1;
             }
+        }
+
+        public void union(int a, int b) {
+            int pa = find(a);
+            int pb = find(b);
+
+            if(pa == pb) return;
+
+            if(size[pa] >= size[pb]) {
+                par[pb] = pa;
+                size[pa] += size[pb];
+            } else {
+                par[pa] = pb;
+                size[pb] += size[pa];
+            }
+        }
+
+        public int find(int u) {
+            if(par[u] == u) return u;
+            return par[u] = find(par[u]);
         }
     }
 
     public String smallestStringWithSwaps(String s, List<List<Integer>> pairs) {
-        this.n = s.length();
-        this.s = s;
-        List<Integer>[] adjList = new ArrayList[n];
-        for (int i = 0; i < n; i++) {
-            adjList[i] = new ArrayList<>();
-        }
-        for (int i = 0; i < pairs.size(); i++) {
-            int u = pairs.get(i).get(0);
-            int v = pairs.get(i).get(1);
+        int n = s.length();
+        Union un = new Union(n);
 
-            adjList[u].add(v);
-            adjList[v].add(u);
+        for(List<Integer> p : pairs) {
+            un.union(p.get(0), p.get(1));
         }
 
-        boolean[] vis = new boolean[n];
+        Map<Integer, List<Integer>> m = new HashMap<>();
 
-        char[] ans = new char[n];
-
-        for (int i = 0; i < n; i++) {
-            if (!vis[i]) {
-                bfs(i, vis, adjList);
-                Collections.sort(alpha);
-                Collections.sort(ind);
-
-                for (int j = 0; j < ind.size(); j++) {
-                    ans[ind.get(j)] = alpha.get(j);
-                }
-            }
+        for(int i = 0; i < n; i++) {
+            int p = un.find(i);
+            m.computeIfAbsent(p, k -> new ArrayList<>()).add((int)s.charAt(i));
         }
 
-        return new String(ans);
+        for(List<Integer> l : m.values()) {
+            Collections.sort(l);
+        }
+
+        char[] ch = new char[n];
+        int[] idx = new int[n];
+
+        for(int i = 0; i < n; i++) {
+            int k = un.find(i);
+            List<Integer> lt = m.get(k);
+
+            ch[i] = (char)(int)lt.get(idx[k]);
+            idx[k]++;
+        }
+
+        return new String(ch);
     }
 }
