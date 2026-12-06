@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0682-baseball-game](https://github.com/Divyansh0208/LeetCode-Journey/tree/master/0682-baseball-game) |
 | [0717-1-bit-and-2-bit-characters](https://github.com/Divyansh0208/LeetCode-Journey/tree/master/0717-1-bit-and-2-bit-characters) |
 | [0724-find-pivot-index](https://github.com/Divyansh0208/LeetCode-Journey/tree/master/0724-find-pivot-index) |
+| [0739-daily-temperatures](https://github.com/Divyansh0208/LeetCode-Journey/tree/master/0739-daily-temperatures) |
 | [0835-image-overlap](https://github.com/Divyansh0208/LeetCode-Journey/tree/master/0835-image-overlap) |
 | [0877-stone-game](https://github.com/Divyansh0208/LeetCode-Journey/tree/master/0877-stone-game) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Divyansh0208/LeetCode-Journey/tree/master/1011-capacity-to-ship-packages-within-d-days) |
@@ -634,6 +635,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0636-exclusive-time-of-functions](https://github.com/Divyansh0208/LeetCode-Journey/tree/master/0636-exclusive-time-of-functions) |
 | [0678-valid-parenthesis-string](https://github.com/Divyansh0208/LeetCode-Journey/tree/master/0678-valid-parenthesis-string) |
 | [0682-baseball-game](https://github.com/Divyansh0208/LeetCode-Journey/tree/master/0682-baseball-game) |
+| [0739-daily-temperatures](https://github.com/Divyansh0208/LeetCode-Journey/tree/master/0739-daily-temperatures) |
 | [0856-score-of-parentheses](https://github.com/Divyansh0208/LeetCode-Journey/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Divyansh0208/LeetCode-Journey/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/Divyansh0208/LeetCode-Journey/tree/master/1021-remove-outermost-parentheses) |
@@ -648,6 +650,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Monotonic Stack
 |  |
 | ------- |
+| [0739-daily-temperatures](https://github.com/Divyansh0208/LeetCode-Journey/tree/master/0739-daily-temperatures) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/Divyansh0208/LeetCode-Journey/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/Divyansh0208/LeetCode-Journey/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/Divyansh0208/LeetCode-Journey/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
