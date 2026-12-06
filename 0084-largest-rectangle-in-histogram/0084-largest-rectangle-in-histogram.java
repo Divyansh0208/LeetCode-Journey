@@ -1,22 +1,17 @@
 class Solution {
-    public int largestRectangleArea(int[] heights) {
-        int ans = 0;
-        int[] pre = new int[heights.length];
-        int[] post = new int[heights.length];
-        Arrays.fill(post, heights.length);
-        Stack<Integer> st = new Stack<>();
-        for(int i = 0; i < heights.length; i++){
-            while(!st.isEmpty() && heights[st.peek()] > heights[i]){
-                post[st.peek()] = i;
-                st.pop();
+    public int largestRectangleArea(int[] h) {
+        int n = h.length, best = 0;
+        int[] st = new int[n + 1];
+        int sp = 0;
+        for (int i = 0; i <= n; i++) {
+            int cur = i == n ? 0 : h[i];
+            while (sp > 0 && h[st[sp - 1]] >= cur) {
+                int height = h[st[--sp]];
+                int left = sp == 0 ? -1 : st[sp - 1];
+                best = Math.max(best, height * (i - left - 1));
             }
-            pre[i] = st.isEmpty() ? -1 : st.peek();
-            st.push(i);
+            st[sp++] = i;
         }
-        for(int i = 0; i < heights.length; i++){
-            int width = post[i] - pre[i] - 1;
-            ans = Math.max(ans, heights[i] * width);
-        }
-        return ans;
+        return best;
     }
 }
