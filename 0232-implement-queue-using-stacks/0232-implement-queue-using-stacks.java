@@ -1,21 +1,25 @@
 class MyQueue {
-    private Stack<Integer> a,b;
-    public MyQueue(){
-        a=new Stack<>();
-        b=new Stack<>();
+    Stack<Integer>a,b;
+    public MyQueue() {
+       a=new Stack<>();
+       b=new Stack<>(); 
     }
     public void push(int x) {
-        while(!a.empty()) b.push(a.pop());
+        while(!b.isEmpty()) a.push(b.pop());
         a.push(x);
-        while(!b.empty()) a.push(b.pop());
     }
     public int pop() {
-        return a.pop();
+        while(!a.isEmpty()) b.push(a.pop());
+        return b.pop();
     }
     public int peek() {
-        return a.peek();
+        while(!a.isEmpty()){
+            b.push(a.pop());
+        }
+        return b.peek();
     }
     public boolean empty() {
-        return a.empty();
+        if(a.isEmpty() && b.isEmpty()) return true;
+        else return false;   
     }
 }
