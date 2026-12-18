@@ -1,26 +1,17 @@
 class Solution {
-    long[] prefixNums;
-    long[] prefixCost;
-    Long[] memo;
-    public long minimumCost(int[] nums, int[] cost, int k) {
-        prefixNums = new long[nums.length+1];
-        prefixCost = new long[nums.length+1];
-        for(int i =0;i<nums.length;i++){
-           prefixNums[i+1] = prefixNums[i] + nums[i];
-           prefixCost[i+1] = prefixCost[i] + cost[i];
-        }
-        memo = new Long[nums.length];
-       return solve(0,nums.length,k);
+  public long minimumCost(int[] nums, int[] cost, int k) {
+    final int n = nums.length;
+    long[] prefixNums = new long[n + 1], prefixCost = new long[n + 1], dp = new long[n + 1];
+    for (int i = 0; i < n; ++i) {
+      prefixNums[i + 1] = prefixNums[i] + nums[i];
+      prefixCost[i + 1] = prefixCost[i] + cost[i];
     }
-    private long solve(int index  , int n ,int k){
-     if(index >= n) return 0;
-     if(memo[index] != null) return memo[index];
-     long ans = Long.MAX_VALUE;
-     long extra = (long) k * (prefixCost[n] - prefixCost[index]);
-     for(int i = index ;i<n;i++){
-        long sum = prefixNums[i+1], cost = prefixCost[i+1] - prefixCost[index], totalCost = sum * cost + extra , remain = solve(i +1 ,  n,k);
-        ans = Math.min(ans , totalCost + remain);
-     }
-      return memo[index] = ans;
-    }         
+    Arrays.fill(dp, Long.MAX_VALUE);
+    dp[n] = 0;
+    for (int i = n - 1; i >= 0; --i)
+      for (int j = i; j < n; ++j)
+        dp[i] = Math.min(dp[i], prefixNums[j + 1] * (prefixCost[j + 1] - prefixCost[i]) + k * (prefixCost[n] - prefixCost[i]) + dp[j + 1]);
+
+    return dp[0];
+  }
 }
