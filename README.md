@@ -112,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/Divyansh0208/LeetCode-Journey/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Divyansh0208/LeetCode-Journey/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3620-network-recovery-pathways](https://github.com/Divyansh0208/LeetCode-Journey/tree/master/3620-network-recovery-pathways) |
+| [3637-trionic-array-i](https://github.com/Divyansh0208/LeetCode-Journey/tree/master/3637-trionic-array-i) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/Divyansh0208/LeetCode-Journey/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3665-twisted-mirror-path-count](https://github.com/Divyansh0208/LeetCode-Journey/tree/master/3665-twisted-mirror-path-count) |
 | [3693-climbing-stairs-ii](https://github.com/Divyansh0208/LeetCode-Journey/tree/master/3693-climbing-stairs-ii) |
