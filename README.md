@@ -499,6 +499,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0486-predict-the-winner](https://github.com/Divyansh0208/LeetCode-Journey/tree/master/0486-predict-the-winner) |
 | [0509-fibonacci-number](https://github.com/Divyansh0208/LeetCode-Journey/tree/master/0509-fibonacci-number) |
 | [0678-valid-parenthesis-string](https://github.com/Divyansh0208/LeetCode-Journey/tree/master/0678-valid-parenthesis-string) |
+| [0799-champagne-tower](https://github.com/Divyansh0208/LeetCode-Journey/tree/master/0799-champagne-tower) |
 | [0877-stone-game](https://github.com/Divyansh0208/LeetCode-Journey/tree/master/0877-stone-game) |
 | [0940-distinct-subsequences-ii](https://github.com/Divyansh0208/LeetCode-Journey/tree/master/0940-distinct-subsequences-ii) |
 | [1025-divisor-game](https://github.com/Divyansh0208/LeetCode-Journey/tree/master/1025-divisor-game) |
