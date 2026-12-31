@@ -778,6 +778,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/Divyansh0208/LeetCode-Journey/tree/master/0022-generate-parentheses) |
+| [0052-n-queens-ii](https://github.com/Divyansh0208/LeetCode-Journey/tree/master/0052-n-queens-ii) |
 | [0301-remove-invalid-parentheses](https://github.com/Divyansh0208/LeetCode-Journey/tree/master/0301-remove-invalid-parentheses) |
 | [1096-brace-expansion-ii](https://github.com/Divyansh0208/LeetCode-Journey/tree/master/1096-brace-expansion-ii) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/Divyansh0208/LeetCode-Journey/tree/master/3348-smallest-divisible-digit-product-ii) |
@@ -927,4 +928,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Divyansh0208/LeetCode-Journey/tree/master/0005-longest-palindromic-substring) |
+## Algorithm X
+|  |
+| ------- |
+| [0052-n-queens-ii](https://github.com/Divyansh0208/LeetCode-Journey/tree/master/0052-n-queens-ii) |
 <!---LeetCode Topics End-->
