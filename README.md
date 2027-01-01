@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0150-evaluate-reverse-polish-notation](https://github.com/Divyansh0208/LeetCode-Journey/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0189-rotate-array](https://github.com/Divyansh0208/LeetCode-Journey/tree/master/0189-rotate-array) |
 | [0198-house-robber](https://github.com/Divyansh0208/LeetCode-Journey/tree/master/0198-house-robber) |
+| [0200-number-of-islands](https://github.com/Divyansh0208/LeetCode-Journey/tree/master/0200-number-of-islands) |
 | [0219-contains-duplicate-ii](https://github.com/Divyansh0208/LeetCode-Journey/tree/master/0219-contains-duplicate-ii) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Divyansh0208/LeetCode-Journey/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Divyansh0208/LeetCode-Journey/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -414,6 +415,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0111-minimum-depth-of-binary-tree](https://github.com/Divyansh0208/LeetCode-Journey/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/Divyansh0208/LeetCode-Journey/tree/master/0112-path-sum) |
+| [0200-number-of-islands](https://github.com/Divyansh0208/LeetCode-Journey/tree/master/0200-number-of-islands) |
 | [0301-remove-invalid-parentheses](https://github.com/Divyansh0208/LeetCode-Journey/tree/master/0301-remove-invalid-parentheses) |
 | [1096-brace-expansion-ii](https://github.com/Divyansh0208/LeetCode-Journey/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Divyansh0208/LeetCode-Journey/tree/master/1202-smallest-string-with-swaps) |
@@ -430,6 +432,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Union-Find
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/Divyansh0208/LeetCode-Journey/tree/master/0200-number-of-islands) |
 | [1202-smallest-string-with-swaps](https://github.com/Divyansh0208/LeetCode-Journey/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/Divyansh0208/LeetCode-Journey/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/Divyansh0208/LeetCode-Journey/tree/master/1267-count-servers-that-communicate) |
@@ -457,6 +460,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/Divyansh0208/LeetCode-Journey/tree/master/0200-number-of-islands) |
 | [0835-image-overlap](https://github.com/Divyansh0208/LeetCode-Journey/tree/master/0835-image-overlap) |
 | [1254-number-of-closed-islands](https://github.com/Divyansh0208/LeetCode-Journey/tree/master/1254-number-of-closed-islands) |
 | [1260-shift-2d-grid](https://github.com/Divyansh0208/LeetCode-Journey/tree/master/1260-shift-2d-grid) |
@@ -549,6 +553,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0111-minimum-depth-of-binary-tree](https://github.com/Divyansh0208/LeetCode-Journey/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/Divyansh0208/LeetCode-Journey/tree/master/0112-path-sum) |
+| [0200-number-of-islands](https://github.com/Divyansh0208/LeetCode-Journey/tree/master/0200-number-of-islands) |
 | [1202-smallest-string-with-swaps](https://github.com/Divyansh0208/LeetCode-Journey/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Divyansh0208/LeetCode-Journey/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/Divyansh0208/LeetCode-Journey/tree/master/1254-number-of-closed-islands) |
