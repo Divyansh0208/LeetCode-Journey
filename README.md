@@ -388,6 +388,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/Divyansh0208/LeetCode-Journey/tree/master/0278-first-bad-version) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Divyansh0208/LeetCode-Journey/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1201-ugly-number-iii](https://github.com/Divyansh0208/LeetCode-Journey/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Divyansh0208/LeetCode-Journey/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -949,4 +950,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1025-divisor-game](https://github.com/Divyansh0208/LeetCode-Journey/tree/master/1025-divisor-game) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Divyansh0208/LeetCode-Journey/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
