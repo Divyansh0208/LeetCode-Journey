@@ -7,7 +7,6 @@ class Solution {
             this.time=time;
         }
     }
-
     public int orangesRotting(int[][] grid) {
         int time=0, m=grid.length, n=grid[0].length;
         Queue<selva> queue=new LinkedList<>();
