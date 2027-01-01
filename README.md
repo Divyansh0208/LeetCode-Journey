@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0011-container-with-most-water](https://github.com/Divyansh0208/LeetCode-Journey/tree/master/0011-container-with-most-water) |
 | [0053-maximum-subarray](https://github.com/Divyansh0208/LeetCode-Journey/tree/master/0053-maximum-subarray) |
+| [0056-merge-intervals](https://github.com/Divyansh0208/LeetCode-Journey/tree/master/0056-merge-intervals) |
 | [0084-largest-rectangle-in-histogram](https://github.com/Divyansh0208/LeetCode-Journey/tree/master/0084-largest-rectangle-in-histogram) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Divyansh0208/LeetCode-Journey/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Divyansh0208/LeetCode-Journey/tree/master/0150-evaluate-reverse-polish-notation) |
@@ -269,6 +270,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0056-merge-intervals](https://github.com/Divyansh0208/LeetCode-Journey/tree/master/0056-merge-intervals) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Divyansh0208/LeetCode-Journey/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0506-relative-ranks](https://github.com/Divyansh0208/LeetCode-Journey/tree/master/0506-relative-ranks) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Divyansh0208/LeetCode-Journey/tree/master/0628-maximum-product-of-three-numbers) |
@@ -961,4 +963,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/Divyansh0208/LeetCode-Journey/tree/master/0146-lru-cache) |
+## Quicksort
+|  |
+| ------- |
+| [0056-merge-intervals](https://github.com/Divyansh0208/LeetCode-Journey/tree/master/0056-merge-intervals) |
 <!---LeetCode Topics End-->
